@@ -1,5 +1,7 @@
 # turkish-uav-simulator
 # LOOK FOR NEW RELEASE / RELEASEDEN İNDİRİN DOSYA ORADA
+
+İf you want to test: **https://ihasiha.netlify.app**
 Turkish UAV Simulator: Kurulum gerektirmeyen web tabanlı 3D İHA/SİHA simülatörü. Bayraktar TB2 ve Kızılelma platformları, görev hedefleri, WASD/fare ve gerçek RC kumanda (Gamepad API) desteği sunar.
 <img width="1372" height="657" alt="Ekran Resmi 2026-12-07 18 43 00" src="https://github.com/user-attachments/assets/8f002a59-5a5f-44f4-9dce-3eb3a93d7f8f" />
 <img width="1379" height="661" alt="Ekran Resmi 2026-12-07 18 42 27" src="https://github.com/user-attachments/assets/e9fd1c12-28da-409d-9fbc-e3d8299e7d47" />
@@ -120,34 +122,3 @@ frontend/src
   store/        Zustand state
 ```
 
-## Yayınlama (publish)
-
-Statik site olarak yayınlanır; sunucu tarafı gerekmez.
-
-```bash
-cd frontend
-npm run build      # dist/ klasörü üretir
-npm run preview    # üretimi yerelde dener
-```
-
-- **Netlify**: `dist` klasörünü https://app.netlify.com/drop adresine sürükleyin. Ya da `npm i -g netlify-cli && netlify deploy --prod --dir=dist`.
-- **Vercel**: `npm i -g vercel && vercel --prod`, framework "Vite", output `dist`.
-- **GitHub Pages**: `dist` içeriğini `gh-pages` dalına atın. `vite.config.ts` içinde `base: './'` olduğu için alt dizinde de çalışır.
-- **Aynı ağdaki cihazlar**: `npm run dev -- --host` ve terminalde yazan ağ adresini açın.
-
-`dist` içindeki `models/*.glb` dosyaları da kopyalanır; modellerin yayında görünmesi için `public/models` klasörünün build'e dahil olduğundan emin olun (Vite otomatik kopyalar).
-
-## Roadmap
-
-- M1 (done): architecture, working browser simulator, procedural UAV, simulated flight model, basic dashboard, unit tests.
-- M2: model polish (gear animation, GLB loading), environment.
-- M3: FastAPI + WebSocket + MAVLink; PX4 SITL only when actually reachable.
-- M4: full dashboard, instruments, timeline.
-- M5: recording, analysis page, CSV/JSON export, SQLite.
-- M6: broader tests, screenshots, deployment.
-
-## Known limitations (M1)
-
-- No recording, analysis page or export yet.
-- Flat terrain with no terrain collision beyond the ground plane.
-- Takeoff and flight handling were verified by unit tests and one browser load; they have not been hands-on flown in the browser by the author.
