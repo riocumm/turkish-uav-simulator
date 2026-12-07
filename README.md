@@ -1,4 +1,5 @@
 # turkish-uav-simulator
+# LOOK FOR NEW RELEASE / RELEASEDEN İNDİRİN DOSYA ORADA
 Turkish UAV Simulator: Kurulum gerektirmeyen web tabanlı 3D İHA/SİHA simülatörü. Bayraktar TB2 ve Kızılelma platformları, görev hedefleri, WASD/fare ve gerçek RC kumanda (Gamepad API) desteği sunar.
 <img width="1372" height="657" alt="Ekran Resmi 2026-12-07 18 43 00" src="https://github.com/user-attachments/assets/8f002a59-5a5f-44f4-9dce-3eb3a93d7f8f" />
 <img width="1379" height="661" alt="Ekran Resmi 2026-12-07 18 42 27" src="https://github.com/user-attachments/assets/e9fd1c12-28da-409d-9fbc-e3d8299e7d47" />
