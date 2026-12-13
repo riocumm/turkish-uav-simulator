@@ -3,8 +3,10 @@
 
 İf you want to test: **https://ihasiha.netlify.app**
 Turkish UAV Simulator: Kurulum gerektirmeyen web tabanlı 3D İHA/SİHA simülatörü. Bayraktar TB2 ve Kızılelma platformları, görev hedefleri, WASD/fare ve gerçek RC kumanda (Gamepad API) desteği sunar.
-<img width="1372" height="657" alt="Ekran Resmi 2026-12-07 18 43 00" src="https://github.com/user-attachments/assets/8f002a59-5a5f-44f4-9dce-3eb3a93d7f8f" />
-<img width="1379" height="661" alt="Ekran Resmi 2026-12-07 18 42 27" src="https://github.com/user-attachments/assets/e9fd1c12-28da-409d-9fbc-e3d8299e7d47" />
+<img width="1379" height="675" alt="Ekran Resmi 2026-12-13 18 39 40" src="https://github.com/user-attachments/assets/888aab48-c66a-46d8-8dc9-20a2fb1e0563" />
+<img width="1379" height="676" alt="Ekran Resmi 2026-12-13 18 39 28" src="https://github.com/user-attachments/assets/d85e74a0-c307-4a69-9850-2f0ebc753059" />
+<img width="1377" height="669" alt="Ekran Resmi 2026-12-13 18 40 58" src="https://github.com/user-attachments/assets/ac209335-3255-4e03-8225-d478fb660cc7" />
+
 [README.md](https://github.com/user-attachments/files/35989770/README.md)
 <img width="1359" height="651" alt="Ekran Resmi 2026-12-07 18 43 25" src="https://github.com/user-attachments/assets/65579255-48d1-4e44-a398-9a81850d2c83" />
 
