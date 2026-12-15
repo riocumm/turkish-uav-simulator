@@ -8,7 +8,6 @@ Turkish UAV Simulator: Kurulum gerektirmeyen web tabanlı 3D İHA/SİHA simülat
 <img width="1377" height="669" alt="Ekran Resmi 2026-12-13 18 40 58" src="https://github.com/user-attachments/assets/ac209335-3255-4e03-8225-d478fb660cc7" />
 
 [README.md](https://github.com/user-attachments/files/35989770/README.md)
-<img width="1359" height="651" alt="Ekran Resmi 2026-12-07 18 43 25" src="https://github.com/user-attachments/assets/65579255-48d1-4e44-a398-9a81850d2c83" />
 
 # Turkish UAV Flight Simulator (Educational)
 
