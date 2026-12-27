@@ -1,8 +1,15 @@
-# turkish-uav-simulator
-# LOOK FOR NEW RELEASE / RELEASEDEN İNDİRİN DOSYA ORADA
+# Turkish UAV Simulator
 
-İf you want to test: **https://ihasiha.netlify.app**
-Turkish UAV Simulator: Kurulum gerektirmeyen web tabanlı 3D İHA/SİHA simülatörü. Bayraktar TB2 ve Kızılelma platformları, görev hedefleri, WASD/fare ve gerçek RC kumanda (Gamepad API) desteği sunar.
+**[Tarayıcıda dene / Try the demo](https://ihasiha.netlify.app)** · **[Son sürüm / Latest release](https://github.com/riocumm/turkish-uav-simulator/releases/latest)**
+
+Kurulum gerektirmeyen, web tabanlı 3D İHA/SİHA uçuş simülatörü. Bayraktar TB2 ve Kızılelma platformları, görev hedefleri, WASD/fare ve Gamepad API üzerinden RC kumanda desteği sunar.
+
+A browser-based 3D UAV flight simulator with TB2 and Kızılelma platforms, mission objectives, keyboard/mouse and Gamepad API controller support. No installation is needed to try the demo.
+
+Eğitim amaçlıdır; uçuş modeli ve veriler simüle edilir. / For educational use; the flight model and data are simulated.
+
+## Ekran görüntüleri / Screenshots
+
 <img width="1379" height="675" alt="Ekran Resmi 2026-12-13 18 39 40" src="https://github.com/user-attachments/assets/888aab48-c66a-46d8-8dc9-20a2fb1e0563" />
 <img width="1379" height="676" alt="Ekran Resmi 2026-12-13 18 39 28" src="https://github.com/user-attachments/assets/d85e74a0-c307-4a69-9850-2f0ebc753059" />
 <img width="1377" height="669" alt="Ekran Resmi 2026-12-13 18 40 58" src="https://github.com/user-attachments/assets/ac209335-3255-4e03-8225-d478fb660cc7" />
